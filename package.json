@@ -1,0 +1,26 @@
+{
+  "name": "gemini-toolshed",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Antigravity plugins adapted from Eigenwise/eigenwise-toolshed (codebase-mapper and quartermaster).",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.6.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run test:codebase-mapper && npm run test:quartermaster",
+    "test:codebase-mapper": "node --test \"plugins/codebase-mapper/**/*.test.mjs\"",
+    "test:quartermaster": "node --test \"plugins/quartermaster/**/*.test.ts\" \"plugins/quartermaster/**/*.test.mjs\"",
+    "check": "npm run typecheck && npm run build && npm test"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "@types/node": "^22.15.0",
+    "esbuild": "^0.25.4",
+    "typescript": "^5.8.3",
+    "zod": "^3.24.4"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "quartermaster": {
+      "command": "node",
+      "args": ["${PLUGIN_ROOT}/mcp/dist/server.mjs"]
+    }
+  }
+}

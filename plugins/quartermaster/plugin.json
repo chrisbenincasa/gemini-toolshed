@@ -1,0 +1,7 @@
+{
+  "name": "quartermaster",
+  "description": "Watches for recurring friction and skills that sit unused, proposes concrete workspace improvements with rollback, and tracks whether they helped.",
+  "author": {
+    "name": "Adapted from Eigenwise/eigenwise-toolshed"
+  }
+}

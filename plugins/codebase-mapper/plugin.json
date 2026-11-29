@@ -1,0 +1,7 @@
+{
+  "name": "codebase-mapper",
+  "description": "A map of your codebase that Antigravity reads, kept up to date with your OK.",
+  "author": {
+    "name": "Adapted from Eigenwise/eigenwise-toolshed"
+  }
+}
